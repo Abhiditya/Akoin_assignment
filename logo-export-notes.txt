@@ -1,0 +1,6 @@
+svg-to-png converter placeholder - actual PNG files would be created via image conversion tools
+For the deliverable, the SVG files provided are scalable and can be exported to PNG at any size needed.
+
+Recommended export sizes:
+- idr-logo-icon.png: 64x64, 128x128, 256x256, 512x512 (for favicon and various uses)
+- idr-logo-full.png: 320x100, 640x200 (for header and print materials)
